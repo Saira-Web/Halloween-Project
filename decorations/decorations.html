@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="autho" content="Saira">
+    <meta name="description" content="Homepage of my little store">
+	 <link rel="stylesheet" href="/styles/normalize.css"> 
+    <link rel="stylesheet" href="/styles/decorations.css">
+    <link rel="icon" type="image/x-icon" href="/images/pumpkin.gif">
+    <title>Halloween Store</title>
+</head>
+<body>
+
+<div class="outer-box">
+<!-- header starts here -->
+    <div class="header-box">
+        <img src="/images/pumpkin.gif" alt="pumpkin">
+        <h1> The Halloween Store</h1> 
+        <h2 class="header-text"> For the little Goblin in all of us!</h2> 
+    </div>
+<!-- header ends her  -->
+
+<!-- navigation starts here -->
+<div class="nav-bar">
+  <ul>
+    <li><a href="/index.html">Home</a></li>
+     <li><a href="/products/products.html">Product List</a></li>
+    <!-- <li><a href="/special.html">Product List</a></li> -->
+    <li><a href="/personal/personal.html">Personal</a></li>
+    <li><a href="/decorations/decorations.html" class="current" >Decorating Ideas</a>
+      <ul class="sub-menu">
+        <li><a href="/decorations/decorations.html#outdoor">Outdoor</a></li>
+        <li><a href="/decorations/decorations.html#indoor">Indoor</a></li>
+        <li><a href="/decorations/decorations.html#table">Table</a></li>
+        <li><a href="/decorations/decorations.html#sweets">Sweets</a></li>
+      </ul>
+    </li>
+    <li><a href="/email.html">Join Email</a></li>
+  </ul>
+</div>
+
+<!-- navigation ends here -->
+
+<!-- sidebar button starts here -->
+  <aside class="sidebar">
+  <ul>
+    <li><a href="/decorations/decorations.html">Outdoor</a></li>
+    <li><a href="/decorations/decorations.html">Indoor</a></li>
+    <li><a href="/decorations/decorations.html">Table</a></li>
+    <li><a href="/decorations/decorations.html">Sweets</a></li>
+  </ul>
+</aside>
+  <!-- End of the side bar buttons -->
+
+  <!-- main content of the website starts here -->
+    <div class="main_content">
+    <h1>Some of my favourite decorating ideas</h1>
+    <h2 id="caption" class="sub_heading">Spooky Pumpkin</h2>
+
+    <!-- Slideshow container -->
+    <div id="slideshow-container">
+        <img id="slide" src="/decorations/carved_pumpkin.jpg" alt="Spooky Pumpkin">
+    </div>
+
+    <!-- Hidden images container -->
+    <div id="slides" style="display: none;">
+        <!-- <img src="/decorations/carved_pumpkin.jpg" alt="Spooky Pumpkin"> -->
+        <img src="/decorations/fireplace.jpg" alt="Halloween Lights">
+        <img src="/decorations/table_setting.jpg" alt="Scary Table Setting">
+        <img src="/decorations/front_door.jpg" alt="Sweet Treats">
+    </div>
+</div>
+	
+        <!-- End of the main content -->
+
+  <!-- footer stars here -->
+  <div class="footer-box">
+      <!-- <p class="footer-item">&copy 2025 Saira Rehman</p> -->
+  </div>
+  <!-- footer ends here -->
+  </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/js/slide_show.js" ></script>
+    <script src="/js/days_to_halloween.js"></script>
+  </body>
+  </html>

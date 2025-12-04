@@ -1,0 +1,172 @@
+/* This is the background image */
+html {
+  background: url("../images/bats.gif") repeat;   
+}
+
+body {
+  font-family: sans-serif;
+  margin: 20px 0;          
+}
+
+/* This is the box around the entire content of the page */
+.outer-box {
+  width: 800px;
+  margin: 0 auto;           
+  background-color : white;
+  border: 2px solid #000;   
+  box-shadow: 5px 5px 15px #000;  
+  padding: 0;                          
+} 
+
+/* This is the style for the header */
+.header-box {
+  border-bottom: 2px solid #000;
+  padding: 10px;
+  background: linear-gradient(45deg, #fff, orange 70%, #000);
+  height: 80px;
+}
+.header-box img { float: left; margin-right: 20px; }
+.header-box h1 { color: #000; font-style: italic; margin: 0; }
+.header-text { margin: 0; padding-left: 20px; }
+
+
+/* The style for the navigation bar starts here */
+#nav_menu {
+  background-color: #000;  
+  border-top: 1px solid #222;
+  border-bottom: 1px solid #222;
+  width: 100%;
+  height: auto;
+}
+
+#nav_menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  background-color: #000;             
+}
+
+#nav_menu li {
+  margin: 0;
+}
+
+#nav_menu a {
+  display: block;
+  padding: 10px 25px;
+  color: #fff;                        
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+  background-color: #000;             
+}
+
+#nav_menu ul li a:hover {
+  background-color: gray;
+}
+
+#nav_menu a.current {
+  color: orange;
+}
+
+/* hide SlickNav menu on desktop */
+.slicknav_menu {
+  display: none;
+}
+
+/* This is the style for the sidebar on the left side */
+.sidebar {
+  float: left;
+  width: 140px;
+  margin-left: 30px;        
+  margin-top: 10px;         
+}
+.sidebar ul {
+  list-style: none;
+  margin: 10px 0 0 0;
+  padding: 0;
+}
+.sidebar li + li { margin-top: 10px; }
+.sidebar a {
+  display: block;
+  background: orange;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px 8px;
+  border: 2px solid #000;
+}
+.sidebar a:hover,
+.sidebar a:focus {
+  color: green;               
+  background: orange;           
+  border: 2px solid black;       
+}
+
+
+/* This is the stype for the main content of the special effects site */
+
+.content-special {
+  padding-left: 200px;
+}
+
+.content-special a {
+  color: orange;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Style for the main content of the special effect site ends here */
+
+/* This is the style for the footer */
+.footer-box {
+  clear: both;
+  border-top: 2px solid #000;
+  font-size: 0.8em;
+  text-align: center;
+  background: linear-gradient(45deg, #000, orange 30%, #fff);
+  padding: 10px;
+}
+.footer-item { margin: 0; }
+
+/* Media query for the page */
+@media (max-width: 767px) {
+
+  html { background: none; }
+  body { font-size: 0.9em; border: none; margin: 0; }
+
+  .outer-box {
+    width: 100%;
+    margin: 0;
+    box-shadow: none;
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+  }
+
+  #nav_menu { display: none; }
+  .slicknav_menu { display: block !important; }
+
+  .content-special {
+    padding-left: 10px;
+    padding-right: 10px;
+    order: 1;
+  }
+
+  .sidebar {
+    float: none;
+    width: 60%;
+    margin: 25px auto 10px;
+    order: 2;
+  }
+
+  .sidebar a { width: 100%; }
+
+  .footer-box {
+    order: 3;
+    margin-top: 40px;
+  }
+}

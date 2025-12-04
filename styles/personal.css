@@ -1,0 +1,180 @@
+/* This is the background image */
+html {
+  background: url("../images/bats.gif") repeat;   
+}
+
+body {
+  font-family: sans-serif;
+  margin: 20px 0;          
+}
+
+/* This is the box around the entire content of the page */
+.outer-box {
+  width: 800px;
+  margin: 0 auto;           
+  background-color : white;
+  border: 2px solid #000;   
+  box-shadow: 5px 5px 15px #000;  
+  padding: 0;                          
+} 
+
+/* This is the style for the header */
+.header-box {
+  border-bottom: 2px solid #000;
+  padding: 10px;
+  background: linear-gradient(45deg, #fff, orange 70%, #000);
+  height: 80px;
+}
+.header-box img { float: left; margin-right: 20px; }
+.header-box h1 { color: #000; font-style: italic; margin: 0; }
+.header-text { margin: 0; padding-left: 20px; }
+
+
+/* The style for the navigation bar starts here */
+.nav-bar {
+  background-color: #000 !important;  
+  border-top: 1px solid #222;
+  border-bottom: 1px solid #222;
+  width: 100%;
+  height: auto;
+}
+
+.nav-bar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  background-color: #000;             
+}
+
+.nav-bar li {
+  margin: 0;
+}
+
+.nav-bar a {
+  display: block;
+  padding: 10px 25px;
+  color: #fff;                        
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+  background-color: #000;             
+}
+
+.nav-bar ul li a:hover{
+  background-color: gray;
+
+}
+
+.nav-bar a.current{
+    color: orange;
+}
+
+/* .nav-bar a:hover {   
+  color: green;                 
+  background-color: grey ; 
+} */
+
+.nav-bar a {
+  transition: background-color 0.3s ease;
+}
+
+/* This is the style for the sidebar on the left side */
+.sidebar {
+  float: left;
+  width: 110px;
+  margin-left: 30px;        
+  margin-top: 10px;         
+}
+.sidebar ul {
+  list-style: none;
+  margin: 35px 0 0 0;
+  padding: 0;
+}
+/* .sidebar li + li { margin-top: 10px; } */
+
+.sidebar li {
+  margin:  8px 0px;
+}
+.sidebar a {
+  display: block;
+  background: orange;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  text-align: left;
+  padding: 10px 8px;
+  border: 2px solid #000;
+  transition: background 0.3s;
+}
+.sidebar a:hover,
+.sidebar a:focus {
+  color: green;               
+  background: orange;           
+  border: 2px solid black;       
+}
+
+.main-box {
+  padding: 20px;
+  margin-left: 200px;      
+}
+.main-content h3 {
+  font-size: 1.2em;
+  font-weight: normal;
+  line-height: 1.4;
+  max-width: 420px;
+  margin: 10px 0 12px;
+}
+
+h1 {
+  font-family: 'Creepster';
+}
+
+h2{
+  font-weight: bold;
+  font-family: sans-serif;
+}
+
+h6{
+  font-family: serif;
+}
+
+p{
+  font-family: serif;
+}
+.main-content h3:first-letter { font-size: 200%; font-weight: bold; }
+.main-content p { max-width: 520px; color: #333; }
+.main-content img { display: block; margin: 8px 0 6px; }
+.main-content a { font-weight: bold; color: orange; text-decoration: none; }
+.main-content a:hover, .main-content a:focus { color: green; }
+/* The style for the HOME navigation bar link */
+.nav-bar .menu-item-home  {color: orange}
+
+/* This is the style for the footer */
+.footer-box {
+  clear: both;
+  border-top: 2px solid #000;
+  font-size: 0.8em;
+  text-align: center;
+  background: linear-gradient(45deg, #000, orange 30%, #fff);
+  padding: 10px;
+}
+.footer-item { margin: 0; }
+
+/* Media query for the page */
+@media (max-width: 800px) {
+  html { background: none; }
+  body { font-size: 0.5em; border: none; }
+  .outer-box, .sidebar, .main-box {
+    width: 100%;
+    margin: 0;
+    box-shadow: none;
+  }
+}
+
+@media (max-width: 479px) {
+  h1 { font-size: 1.2em; }
+  h3 { font-size: 0.95em; }
+  p, .header-text { font-size: 0.9em; }
+}

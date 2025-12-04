@@ -1,0 +1,204 @@
+/* This is the background image */
+html {
+  background: url("../images/bats.gif") repeat;   
+}
+
+body {
+  font-family: sans-serif;
+  margin: 20px 0;          
+}
+
+/* This is the box around the entire content of the page */
+.outer-box {
+  width: 800px;
+  margin: 0 auto;           
+  background-color : white;
+  border: 2px solid #000;   
+  box-shadow: 5px 5px 15px #000;  
+  padding: 0;                          
+} 
+
+/* This is the style for the header */
+.header-box {
+  border-bottom: 2px solid #000;
+  padding: 10px;
+  background: linear-gradient(45deg, #fff, orange 70%, #000);
+  height: 80px;
+}
+.header-box img { float: left; margin-right: 20px; }
+.header-box h1 { color: #000; font-style: italic; margin: 0; }
+.header-text { margin: 0; padding-left: 20px; }
+
+
+/* The style for the navigation bar starts here */
+.nav-bar {
+  background-color: #000 !important;  
+  border-top: 1px solid #222;
+  border-bottom: 1px solid #222;
+  width: 100%;
+  height: auto;
+}
+
+.nav-bar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  background-color: #000;             
+}
+
+.nav-bar li {
+  margin: 0;
+}
+
+.nav-bar a {
+  display: block;
+  padding: 10px 25px;
+  color: #fff;                        
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+  background-color: #000;             
+}
+
+
+.nav-bar ul li a:hover{
+  background-color: gray;
+
+}
+
+.nav-bar a.current{
+    color: orange;
+}
+
+.nav-bar a {
+  transition: background-color 0.3s ease;
+}
+
+/* This is the style for the sidebar on the left side */
+.sidebar {
+  float: left;
+  width: 110px;
+  margin-left: 30px;        
+  margin-top: 10px;         
+}
+.sidebar ul {
+  list-style: none;
+  margin: 35px 0 0 0;
+  padding: 0;
+}
+
+.sidebar li {
+  margin:  8px 0px;
+}
+.sidebar a {
+  display: block;
+  background: orange;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  text-align: left;
+  padding: 10px 8px;
+  border: 2px solid #000;
+  transition: background 0.3s;
+}
+.sidebar a:hover,
+.sidebar a:focus {               
+  background: orange;           
+  border: 2px solid black;       
+}
+
+/* Table */
+
+.table-heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+section {
+  width: auto;
+  margin-left: 150px; 
+  margin-top: 30px; 
+  display: block;
+  margin-bottom: 25px;
+}
+
+
+section h1 {
+  margin-top: 0;
+  font-weight: bold;
+}
+
+section caption {
+  margin: 0 0 15px 0;
+  font-size: 28px;
+  text-align: center;
+  font-weight: bold;
+}
+/* Space between <td> of the table set - column 20px */
+section table {
+  border-collapse: separate;
+  border-spacing: 30px 0; 
+}
+
+section table thead th {
+  text-align: left;
+  font-weight: bold;
+  padding: 4px 10px 6px 10px;
+  color: #555;
+  font-size: 15px;
+}
+
+section table td {
+  padding: 5px 10px;
+  vertical-align: top;
+  font-weight: bold;
+}
+
+tbody tr td:last-child {
+  background-color: #F5DEB3;
+  text-align: right;
+}
+
+section table a {
+  color: #000000;
+  text-decoration: underline;
+}
+
+section table a:hover {
+  text-decoration: underline;
+}
+
+
+/* --- Footer --- */
+.footer-box {
+  border-top: 2px solid black;
+  font-size: 0.8em;
+  text-align: center;
+  background: linear-gradient(45deg, black, orange 30%, white);
+  padding: 10px;
+}
+
+.footer-item {
+  margin: 0;
+}
+
+@media (max-width: 800px) {
+  .products {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .nav-bar ul {
+    flex-direction: column;
+  }
+}
